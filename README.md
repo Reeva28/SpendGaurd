@@ -65,7 +65,7 @@ See the [architecture notes](docs/architecture.md) for component responsibilitie
 
 ## 📲 Install
 
-**[Open the latest GitHub Release](../../releases/latest)** and download the attached `SpendGuard.apk` asset when one is published.
+**[Open the latest GitHub Release](https://github.com/Reeva28/SpendGaurd/releases/download/v1.5/SpendGaurd.v1.5.apk)** and download the attached `SpendGuard.apk` asset when one is published.
 
 > The repository is currently intended to be private. Only people with access to the private repository can access its release downloads. Android may ask you to allow installation from the browser or file manager. Review the permissions during setup before enabling monitoring.
 
