@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rupee symbol inside a shield -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F3E9DD"
+        android:pathData="M54,26 L76,34 L76,52 C76,66 66,77 54,82 C42,77 32,66 32,52 L32,34 Z" />
+    <path
+        android:fillColor="#332116"
+        android:pathData="M43,40 L65,40 L65,44 L57.5,44 C58.6,45.1 59.4,46.5 59.7,48 L65,48 L65,52 L59.7,52 C59,56.2 55.4,59 51,59 L50.2,59 L61,70 L55.5,70 L44,58 L44,55 L51,55 C53.2,55 55,53.8 55.6,52 L43,52 L43,48 L55.6,48 C55,46.2 53.2,44 51,44 L43,44 Z" />
+</vector>

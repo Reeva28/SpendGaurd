@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+**/build/
+
+# Local Android SDK configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Native build output
+.externalNativeBuild/
+.cxx/
+
+# Generated Android packages and mappings
+*.apk
+*.aab
+*.ap_
+*.dex
+mapping.txt
+
+# Local signing material and credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+secrets.properties
+keystore.properties
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Crash reports and captures
+captures/
+*.hprof
